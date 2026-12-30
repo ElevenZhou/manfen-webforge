@@ -1,6 +1,22 @@
 # Manfen WebForge（满分 Web 游戏引擎）
 
+[![CI](https://github.com/ElevenZhou/manfen-webforge/actions/workflows/ci.yml/badge.svg)](https://github.com/ElevenZhou/manfen-webforge/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Release](https://img.shields.io/badge/Release-v0.1.0-brightgreen.svg)](https://github.com/ElevenZhou/manfen-webforge/releases/tag/v0.1.0)
+[![Three.js](https://img.shields.io/badge/Three.js-r187-black.svg)](https://threejs.org/)
+
 > **品牌**：满分（Manfen） · **方向**：Web 路线（AI 原生 2D/3D Web 游戏微内核）
+
+![Manfen WebForge Gameplay Preview](./qa-evidence/02-playing.png)
+
+## 快速开始（Quick Start）
+
+```bash
+npm install
+npm run dev      # 启动本地开发服务器 (http://localhost:5173)
+npm run build    # TypeScript 类型检查 + Vite 生产构建
+npm run verify   # Playwright 无头运行验收（0 报错 + 自动截图）
+```
 
 ## 明星队基因融合（优中选优）
 
@@ -34,3 +50,16 @@ manfen-webforge/
 - **M1（微内核可用）**：完成 `createGame` 统一循环、输入映射、Web Audio 合成器、Debug 探针与 2D/3D 双 Starter Kit。
 - **M2（物理与验收）**：接入 Rapier 2D/3D 物理扩展包与确定性输入回放脚本。
 - **M3（多端发布）**：补齐微信小游戏适配器与一键静态包/PWA 打包。
+
+## Manfen (满分) Open-Source Suite
+
+| Repository | Role | Link |
+| --- | --- | --- |
+| **Manfen WebForge** | AI-native 2D/3D Web game micro-kernel & Playwright verification toolkit | https://github.com/ElevenZhou/manfen-webforge |
+| **Manfen Godot Bridge** | Godot 4 MCP bridge & headless verification suite for AI agents | https://github.com/ElevenZhou/manfen-godot-bridge |
+| **Manfen GameStudio** | Multi-agent AI game production cockpit & workflow orchestrator | https://github.com/ElevenZhou/manfen-gamestudio |
+| **Manfen SkillPack** | Curated AI game development skills, prompts, and QA checklists | https://github.com/ElevenZhou/manfen-skillpack |
+
+## License
+
+MIT © Manfen Contributors. See [LICENSE](./LICENSE).
