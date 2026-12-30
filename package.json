@@ -1,0 +1,32 @@
+{
+  "name": "@manfen/webforge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Manfen WebForge — AI-native 2D/3D Web game micro-kernel & verification toolkit.",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4175",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.52.0",
+    "typescript": "^5.8.0",
+    "vite": "^6.3.0"
+  },
+  "keywords": [
+    "manfen",
+    "webforge",
+    "ai-gamedev",
+    "threejs",
+    "webgpu",
+    "pixijs",
+    "rapier"
+  ],
+  "license": "MIT"
+}

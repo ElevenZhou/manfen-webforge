@@ -1,0 +1,133 @@
+{
+  "brand": "Manfen WebForge",
+  "url": "http://127.0.0.1:4175/",
+  "launcher": "system-chrome",
+  "passed": true,
+  "assertions": {
+    "zeroConsoleErrors": true,
+    "zeroPageErrors": true,
+    "canvasNonZero": true,
+    "titlePhaseValid": true,
+    "playingPhaseValid": true,
+    "movedIn3D": true,
+    "pausedPhaseValid": true,
+    "resumedPhaseValid": true
+  },
+  "metrics": {
+    "canvas": {
+      "exists": true,
+      "width": 1280,
+      "height": 720
+    },
+    "movedDistance": 6.247,
+    "titleFrame": 3,
+    "actionFrame": 28,
+    "fps": 20
+  },
+  "snapshots": {
+    "title": {
+      "brand": "Manfen WebForge",
+      "backend": "three-webgl2",
+      "phase": "title",
+      "fps": 67,
+      "frame": 3,
+      "entities": 13,
+      "custom": {
+        "playerX": 0,
+        "playerY": 0,
+        "playerZ": 9.5,
+        "score": 0,
+        "beaconsCollected": 0,
+        "beaconsTotal": 8,
+        "shields": 3,
+        "timeRemaining": 90,
+        "muted": false
+      }
+    },
+    "playing": {
+      "brand": "Manfen WebForge",
+      "backend": "three-webgl2",
+      "phase": "playing",
+      "fps": 36,
+      "frame": 13,
+      "entities": 13,
+      "custom": {
+        "playerX": 0,
+        "playerY": 0,
+        "playerZ": 9.5,
+        "score": 0,
+        "beaconsCollected": 0,
+        "beaconsTotal": 8,
+        "shields": 3,
+        "timeRemaining": 89.83,
+        "muted": false
+      }
+    },
+    "action": {
+      "brand": "Manfen WebForge",
+      "backend": "three-webgl2",
+      "phase": "playing",
+      "fps": 20,
+      "frame": 28,
+      "entities": 13,
+      "custom": {
+        "playerX": 4.417,
+        "playerY": 1.85,
+        "playerZ": 5.083,
+        "score": 0,
+        "beaconsCollected": 0,
+        "beaconsTotal": 8,
+        "shields": 3,
+        "timeRemaining": 89.17,
+        "muted": false
+      }
+    },
+    "pause": {
+      "brand": "Manfen WebForge",
+      "backend": "three-webgl2",
+      "phase": "paused",
+      "fps": 21,
+      "frame": 36,
+      "entities": 13,
+      "custom": {
+        "playerX": 4.954,
+        "playerY": 1.74,
+        "playerZ": 4.546,
+        "score": 0,
+        "beaconsCollected": 0,
+        "beaconsTotal": 8,
+        "shields": 3,
+        "timeRemaining": 88.98,
+        "muted": false
+      }
+    },
+    "resume": {
+      "brand": "Manfen WebForge",
+      "backend": "three-webgl2",
+      "phase": "playing",
+      "fps": 14,
+      "frame": 42,
+      "entities": 13,
+      "custom": {
+        "playerX": 5.003,
+        "playerY": 1.379,
+        "playerZ": 4.497,
+        "score": 0,
+        "beaconsCollected": 0,
+        "beaconsTotal": 8,
+        "shields": 3,
+        "timeRemaining": 88.9,
+        "muted": false
+      }
+    }
+  },
+  "screenshots": [
+    "qa-evidence/01-title.png",
+    "qa-evidence/02-playing.png",
+    "qa-evidence/03-action.png",
+    "qa-evidence/04-pause.png"
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "timestamp": "2026-12-30T19:17:13.816Z"
+}
